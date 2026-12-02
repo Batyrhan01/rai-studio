@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R&amp;I Studio: фотостудия на Чокина, 6 в Астане</title>
+<meta name="description" content="Новогодние, семейные и парные съёмки в Астане: фотограф, студия, четыре локации, образы и обработка. Чокина, 6, ЖК Жагалау. Запись в WhatsApp.">
+<meta property="og:title" content="R&I Studio: фотостудия в Астане">
+<meta property="og:description" content="Фотограф, студия, четыре локации, образы и обработка. Чокина, 6. Запись в WhatsApp.">
+<meta property="og:image" content="https://batyrhan01.github.io/rai-studio/share.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500&family=Onest:wght@400;500;600&display=swap&subset=cyrillic,cyrillic-ext" rel="stylesheet">
+<style>
+:root{--bg:#F4EEE6;--bg2:#EAE1D5;--ink:#2A2A2C;--muted:#6C6358;--line:#D9CDBE;--accent:#7A1F2B;--berry:#A4262F;--pine:#1F3B2F;--gold:#B8924A;--wrap:1140px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Onest,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;letter-spacing:-.01em;margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;background:var(--accent);color:#fff;font:600 16px Onest,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:var(--berry)}
+.btn:active{transform:scale(.98)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+a:focus-visible,button:focus-visible,input:focus-visible+label{outline:2px solid var(--accent);outline-offset:3px}
+.eyebrow{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 14px;font-weight:600}
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:38px;height:38px}
+.logo span{font:600 17px/1 'Bodoni Moda',serif;letter-spacing:.04em}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:15px;color:var(--muted)}
+.nav ul a:hover{color:var(--ink)}
+.nav .btn{min-height:42px;padding:0 20px;font-size:15px}
+.hero{padding:56px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(42px,5.6vw,72px);line-height:1.04}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:30em;margin:22px 0 0}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px;align-items:center}
+.hero .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:32px 0 0;padding:0;list-style:none;font-size:15px;color:var(--muted)}
+.hero .facts li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:9px;vertical-align:middle}
+.hero-img{border-radius:220px 220px 18px 18px;overflow:hidden;aspect-ratio:4/5;background:var(--bg2);box-shadow:0 30px 60px -30px rgba(122,31,43,.5)}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+section{padding:88px 0}
+.sec-head{max-width:680px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(32px,4vw,48px);line-height:1.1}
+.sec-head p{color:var(--muted);margin:16px 0 0}
+.cf-sec{background:var(--bg2);padding:88px 0 72px}
+.cf-sec .sec-head{margin-left:auto;margin-right:auto;text-align:center;padding:0 24px}
+.cf-sec .cf-cap{color:var(--ink)}
+.cf-sec .cf-cap h3 a{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:6px;text-decoration-thickness:2px}
+.cf-sec .cf-cap h3 a:hover{color:var(--accent)}
+/* coverflow */
+.cf{position:relative;margin-top:24px;--cf-card:clamp(148px,22vw,260px)}
+.cf-frame{overflow:hidden;padding:40px 0;cursor:grab;touch-action:pan-y;outline:none}
+.cf-frame:active{cursor:grabbing}
+.cf-frame:focus-visible{box-shadow:inset 0 0 0 2px var(--accent)}
+.cf-track{position:relative;height:var(--cf-card);transform-style:preserve-3d;user-select:none;-webkit-user-select:none}
+.cf-card{position:absolute;left:50%;top:0;width:var(--cf-card);aspect-ratio:1;border-radius:16px;overflow:hidden;background:var(--line);box-shadow:0 18px 40px -16px rgba(0,0,0,.45);will-change:transform}
+.cf-card img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.cf-arrow{position:absolute;top:50%;z-index:200;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:color-mix(in srgb,var(--bg) 85%,transparent);color:var(--ink);display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px)}
+.cf-arrow svg{width:20px;height:20px}
+.cf-prev{left:8px}.cf-next{right:8px}
+.cf-cap{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 20px;min-height:236px}
+.cf-cap .sub{font-size:15px;color:var(--muted);margin:0}
+.cf-cap h3{font-size:clamp(26px,3vw,34px);line-height:1.15;margin:10px 0 0}
+.cf-cap h3 a{color:inherit;text-decoration:none}
+.cf-cap dl{width:100%;max-width:340px;margin:26px 0 0;font-size:15px}
+.cf-cap dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.cf-cap dt{color:var(--muted)}
+.cf-cap dd{margin:0;font-weight:600;text-align:right}
+.cf-cap .note{font-size:13px;color:var(--muted);margin:12px 0 0}
+.cf-cap.swap .sub,.cf-cap.swap h3{animation:cf-fade .35s ease}
+@keyframes cf-fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.cf-dots{display:flex;justify-content:center;gap:8px;margin-top:6px}
+.cf-dots button{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:var(--ink);opacity:.25;cursor:pointer}
+.cf-dots button[aria-current="true"]{opacity:1}
+.cf-dots button::after{content:"";display:block;margin:-10px}
+@media (max-width:600px){.cf{--cf-card:56vw}}
+/* builder */
+.build{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+fieldset{border:0;margin:0 0 30px;padding:0}
+legend{font:500 22px 'Bodoni Moda',serif;padding:0;margin-bottom:14px}
+legend span{color:var(--accent);margin-right:8px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts label{display:block;padding:12px 20px;border-radius:14px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line);cursor:pointer;font-weight:500;transition:.2s}
+.opts label small{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:2px;max-width:17em;line-height:1.35}
+.opts label:hover{box-shadow:inset 0 0 0 1.5px var(--accent)}
+.opts input:checked+label{background:var(--accent);color:#fff;box-shadow:none}
+.opts input:checked+label small{color:#f0d9d3}
+.opts input:focus-visible+label{outline:2px solid var(--accent);outline-offset:3px}
+.opts.loc label{flex:1 1 calc(50% - 10px)}
+.receipt{background:#fff;border-radius:6px;padding:30px 28px;position:sticky;top:90px;box-shadow:0 24px 50px -28px rgba(42,42,44,.45);border-top:6px solid var(--accent)}
+.receipt h3{font-size:26px}
+.receipt .small{font-size:13px;color:var(--muted);margin:2px 0 18px}
+.receipt dl{margin:0}
+.receipt dl div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.receipt dt{color:var(--muted)}
+.receipt dd{margin:0;font-weight:600;text-align:right}
+.receipt .inc{margin:20px 0 4px;padding:0;list-style:none;font-size:14.5px;color:var(--muted)}
+.receipt .inc li{padding:3px 0 3px 22px;position:relative}
+.receipt .inc li::before{content:"";position:absolute;left:3px;top:12px;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.receipt .price{margin:16px 0 22px;font:italic 500 20px 'Bodoni Moda',serif;color:var(--accent)}
+.receipt .btn{width:100%}
+/* includes */
+.inc-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.inc-grid img{border-radius:18px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.ticks{list-style:none;margin:22px 0 0;padding:0}
+.ticks li{padding:13px 0 13px 34px;border-bottom:1px solid var(--line);position:relative}
+.ticks li::before{content:"";position:absolute;left:4px;top:21px;width:14px;height:7px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
+.ticks small{display:block;color:var(--muted);font-size:14px}
+.prep{background:var(--pine);color:#F4EEE6}
+.prep .sec-head p,.prep .eyebrow{color:#d9c79a}
+.prep-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.prep-grid div{padding:24px 22px;border:1px solid rgba(244,238,230,.25);border-radius:14px}
+.prep-grid b{display:block;font:500 22px 'Bodoni Moda',serif;margin-bottom:8px}
+.prep-grid span{font-size:15px;color:#e5dccd}
+.who{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.who div{padding:22px 18px;background:#fff;border-radius:14px;box-shadow:inset 0 0 0 1px var(--line);font-weight:500}
+.who small{display:block;color:var(--muted);font-weight:400;font-size:14px;margin-top:4px}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev figure{margin:0;padding:26px;background:#fff;border-radius:14px;box-shadow:inset 0 0 0 1px var(--line)}
+.rev blockquote{margin:0 0 16px;font-size:16px}
+.rev figcaption{font-size:14px;color:var(--muted)}
+.rev figcaption b{color:var(--ink);font-weight:600}
+.rating{display:flex;gap:14px;align-items:baseline;margin-bottom:28px;color:var(--muted)}
+.rating b{font:500 44px 'Bodoni Moda',serif;color:var(--ink)}
+.find-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.find-grid img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.find dl{margin:24px 0 28px}
+.find dl div{display:flex;gap:18px;padding:12px 0;border-bottom:1px solid var(--line)}
+.find dt{width:110px;flex:none;color:var(--muted)}
+.find dd{margin:0}
+footer{padding:36px 0 110px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer a{color:inherit}
+.bar{display:none}
+@media (max-width:960px){
+ .nav ul{display:none}
+ .hero-grid,.build,.inc-grid,.find-grid{grid-template-columns:1fr;gap:36px}
+ .hero-img{max-width:420px;aspect-ratio:4/5}
+ .prep-grid{grid-template-columns:1fr 1fr}
+ .who{grid-template-columns:1fr 1fr}
+ .rev{grid-template-columns:1fr}
+ .receipt{position:static}
+ section,.cf-sec{padding:64px 0}
+}
+@media (max-width:600px){
+ body{font-size:16px}
+ .wrap{padding:0 20px}
+ .nav .btn{display:none}
+ .hero{padding:32px 0 48px}
+ .hero .cta .btn{width:100%}
+ .opts.loc label{flex:1 1 100%}
+ .prep-grid,.who{grid-template-columns:1fr}
+ .bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+ .bar .btn{flex:1;min-height:46px;padding:0 10px;font-size:15px}
+ footer .wrap{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#top" aria-label="R&I Studio, наверх">
+   <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="#2A2A2C" stroke-width="1.2" stroke-dasharray="1.2 2.6"/><text x="20" y="19" text-anchor="middle" font-family="Bodoni Moda,serif" font-size="9.5" font-weight="600" fill="#7A1F2B">Rai</text><text x="20" y="28" text-anchor="middle" font-family="Bodoni Moda,serif" font-size="7" letter-spacing=".6" fill="#2A2A2C">Studio</text></svg>
+   <span>R&amp;I Studio</span>
+  </a>
+  <ul>
+   <li><a href="#lokacii">Локации</a></li>
+   <li><a href="#sobrat">Собрать съёмку</a></li>
+   <li><a href="#otzyvy">Отзывы</a></li>
+   <li><a href="#kak-nayti">Как найти</a></li>
+  </ul>
+  <a class="btn" href="https://wa.me/77005014142?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%82%D0%B8%D0%BC%20%D1%81%D1%8A%D1%91%D0%BC%D0%BA%D1%83%20%D0%B2%20R%26I%20Studio." target="_blank" rel="noopener">Записаться</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <p class="eyebrow">Фотостудия · Астана</p>
+   <h1>Новогодняя съёмка на&nbsp;<em>Чокина,&nbsp;6</em></h1>
+   <p class="lead">Фотограф, студия, четыре праздничные локации, образы и обработка. Пишете в WhatsApp, время подбирают под вас.</p>
+   <div class="cta">
+    <a class="btn" href="https://wa.me/77005014142?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%82%D0%B8%D0%BC%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D1%8E%D1%8E%20%D1%81%D1%8A%D1%91%D0%BC%D0%BA%D1%83.%20%D0%9A%D0%B0%D0%BA%D0%B8%D0%B5%20%D0%B5%D1%81%D1%82%D1%8C%20%D0%BE%D0%BA%D0%BD%D0%B0%3F" target="_blank" rel="noopener">Записаться в WhatsApp</a>
+    <a class="btn ghost" href="#lokacii">Посмотреть локации</a>
+   </div>
+   <ul class="facts">
+    <li>50–70 фото с цветокоррекцией</li>
+    <li>4 образа</li>
+    <li>Семья, пара, один человек</li>
+   </ul>
+  </div>
+  <div class="hero-img"><img src="img/hero.webp" width="1100" height="1650" alt="Девушка в чёрном у ёлки на фоне бордовых штор в студии R&amp;I" fetchpriority="high"></div>
+ </div>
+</section>
+
+<section class="cf-sec" id="lokacii">
+ <div class="sec-head"><p class="eyebrow">Съёмки студии</p><h2>Красные шторы, огни, ёлки</h2><p>Кадры из студии на Чокина, 6. Тяните карточки или листайте стрелками.</p></div>
+ <div class="cf" role="region" aria-roledescription="карусель" aria-label="Кадры из студии">
+  <div class="cf-frame" tabindex="0"><div class="cf-track"></div></div>
+  <button class="cf-arrow cf-prev" type="button" aria-label="Предыдущее фото"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg></button>
+  <button class="cf-arrow cf-next" type="button" aria-label="Следующее фото"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7.5 4.5 13 10l-5.5 5.5"/></svg></button>
+ </div>
+ <div class="cf-cap" aria-live="polite">
+  <p class="sub"></p>
+  <h3><a href="#" target="_blank" rel="noopener"></a></h3>
+  <dl></dl>
+  <p class="note">Состав съёмки из поста студии, декабрь 2026. Цену назовут в WhatsApp.</p>
+ </div>
+ <div class="cf-dots"></div>
+</section>
+
+<section id="sobrat">
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Заявка в одно касание</p><h2>Соберите съёмку</h2><p>В Instagram студия просит написать слово «НОВЫЙ ГОД». Здесь можно сразу выбрать, кто придёт и в какую локацию, и отправить готовое сообщение.</p></div>
+  <div class="build">
+   <form id="f" onsubmit="return false">
+    <fieldset class="opts-w"><legend><span>1</span>Кто придёт</legend>
+     <div class="opts">
+      <input type="radio" name="who" id="w1" value="один человек"><label for="w1">Один</label>
+      <input type="radio" name="who" id="w2" value="пара" checked><label for="w2">Пара</label>
+      <input type="radio" name="who" id="w3" value="семья"><label for="w3">Семья</label>
+     </div>
+    </fieldset>
+    <fieldset><legend><span>2</span>Локация</legend>
+     <div class="opts loc">
+      <input type="radio" name="loc" id="l1" value="Зимняя сказка"><label for="l1">Зимняя сказка<small>тёмный диван, красный плед, подарки</small></label>
+      <input type="radio" name="loc" id="l2" value="Красный бархат" checked><label for="l2">Красный бархат<small>красные шторы, ёлка, белое кресло</small></label>
+      <input type="radio" name="loc" id="l3" value="Вечер огней"><label for="l3">Вечер огней<small>гирлянды, ёлка, мягкое кресло</small></label>
+      <input type="radio" name="loc" id="l4" value="Тайный уголок"><label for="l4">Тайный уголок<small>ёлка с золотыми шарами, клетчатый плед</small></label>
+     </div>
+    </fieldset>
+    <fieldset><legend><span>3</span>Что ещё нужно</legend>
+     <div class="opts">
+      <input type="radio" name="extra" id="e1" value="" checked><label for="e1">Ничего</label>
+      <input type="radio" name="extra" id="e2" value="со свитерами"><label for="e2">Новогодние свитера<small>2 в подарок к новогодней съёмке</small></label>
+      <input type="radio" name="extra" id="e3" value="подарочный сертификат"><label for="e3">Подарочный сертификат</label>
+     </div>
+    </fieldset>
+   </form>
+   <aside class="receipt" aria-live="polite">
+    <h3>Ваша съёмка</h3>
+    <p class="small">R&amp;I Studio · Чокина, 6</p>
+    <dl>
+     <div><dt>Кто</dt><dd id="r-who"></dd></div>
+     <div><dt>Локация</dt><dd id="r-loc"></dd></div>
+     <div><dt>Дополнительно</dt><dd id="r-ex"></dd></div>
+    </dl>
+    <ul class="inc">
+     <li>Фотограф и аренда студии</li>
+     <li>4 образа для съёмки</li>
+     <li>Помощь с позированием</li>
+     <li>50–70 фото с цветокоррекцией</li>
+    </ul>
+    <p class="price">Цену назовут в WhatsApp</p>
+    <a class="btn" id="send" href="#" target="_blank" rel="noopener">Отправить в WhatsApp</a>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section style="background:var(--bg2)">
+ <div class="wrap inc-grid">
+  <img src="img/para.webp" width="900" height="705" loading="lazy" alt="Пара на тёмном диване у ёлки смотрит в сторону света">
+  <div>
+   <p class="eyebrow">В съёмку входит</p>
+   <h2 style="font-size:clamp(32px,4vw,48px);line-height:1.1">Всё, что нужно для кадров</h2>
+   <ul class="ticks">
+    <li>Фотограф и аренда студии</li>
+    <li>4 праздничные локации<small>Зимняя сказка, Красный бархат, Вечер огней, Тайный уголок</small></li>
+    <li>4 образа для съёмки</li>
+    <li>Помощь с позированием</li>
+    <li>50–70 фотографий с цветокоррекцией</li>
+    <li>2 новогодних свитера в подарок<small>к новогодней съёмке, по их посту от 30 ноября 2026</small></li>
+    <li>Подарочный сертификат<small>цену и условия назовут в WhatsApp</small></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="prep">
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Перед съёмкой</p><h2>Как готовятся</h2><p>Советы из закреплённых сторис студии.</p></div>
+  <div class="prep-grid">
+   <div><b>Макияж</b><span>Чуть ярче, чем в жизни. Кожа матовая.</span></div>
+   <div><b>Причёска</b><span>Аккуратная, без пушистости. Если сомневаетесь, возьмите визажиста.</span></div>
+   <div><b>Время</b><span>Приходите за 10–15 минут, чтобы спокойно переодеться и настроиться.</span></div>
+   <div><b>С собой</b><span>Аксессуары, расчёска, пудра и дополнительный образ.</span></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Для кого</p><h2>Кого здесь снимают</h2><p>По описанию студии в Instagram.</p></div>
+  <div class="who">
+   <div>Семьи<small>новогодние семейные съёмки</small></div>
+   <div>Пары<small>парные съёмки</small></div>
+   <div>Один человек<small>индивидуальные</small></div>
+   <div>Гендер-пати<small>праздник с фотографом</small></div>
+   <div>В подарок<small>подарочные сертификаты</small></div>
+  </div>
+ </div>
+</section>
+
+<section id="otzyvy" style="background:var(--bg2)">
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Отзывы</p><h2>Что пишут гости</h2></div>
+  <div class="rating"><b>4,3</b><span>в 2ГИС, 23 оценки, 15 отзывов</span></div>
+  <div class="rev">
+   <figure><blockquote>Новогодняя съёмка понравилась: красивая локация, вежливый персонал, фото получились стильные. Отзыв был на казахском, здесь пересказ.</blockquote><figcaption><b>Молдир Заманбекова</b>, 25 ноября 2026</figcaption></figure>
+   <figure><blockquote>Сын у неё особенный, поймать его в кадре непросто, а фотограф справился. За съёмку успели сменить несколько локаций и образов.</blockquote><figcaption><b>Ник</b>, 28 июня 2026</figcaption></figure>
+   <figure><blockquote>Съёмка понравилась. Фотограф внимательный, подсказывает и помогает, фото получились такие, что останутся на годы.</blockquote><figcaption><b>Камила Даулетбек</b>, 6 июня 2026</figcaption></figure>
+   <figure><blockquote>Ходила на съёмку, локации назвала самыми красивыми, фото вышли лучше, чем она ожидала.</blockquote><figcaption><b>Aisaule E</b>, 7 июня 2026</figcaption></figure>
+   <figure><blockquote>Осталась довольна фотографиями, отметила хорошие локации для съёмки и рекомендует студию.</blockquote><figcaption><b>Ксения Фонзак</b>, 21 ноября 2026</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section id="kak-nayti" class="find">
+ <div class="wrap find-grid">
+  <div>
+   <p class="eyebrow">Как найти</p>
+   <h2 style="font-size:clamp(32px,4vw,48px);line-height:1.1">Чокина, 6, Жагалау</h2>
+   <dl>
+    <div><dt>Адрес</dt><dd>улица Шафика Чокина, 6, Нура, Астана</dd></div>
+    <div><dt>Ориентир</dt><dd>ЖК «Жагалау», красный кирпичный дом. Рядом 10 парковочных мест (по 2ГИС)</dd></div>
+    <div><dt>Когда</dt><dd>по предварительной записи, время подберут в WhatsApp</dd></div>
+    <div><dt>Телефон</dt><dd><a href="tel:+77073139319">+7 707 313-93-19</a></dd></div>
+    <div><dt>Соцсети</dt><dd><a href="https://instagram.com/rai_studiio" target="_blank" rel="noopener">Instagram @rai_studiio</a></dd></div>
+   </dl>
+   <a class="btn" href="https://wa.me/77005014142?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%82%D0%B8%D0%BC%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%81%D1%8A%D1%91%D0%BC%D0%BA%D1%83." target="_blank" rel="noopener">Написать в WhatsApp</a>
+  </div>
+  <img src="img/fasad.webp" width="1100" height="1467" loading="lazy" alt="Жилой комплекс с красными кирпичными вставками на Чокина, 6, фото из 2ГИС">
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>R&amp;I Studio (Rai studio), фотостудия, Астана</span>
+  <span><a href="https://instagram.com/rai_studiio" target="_blank" rel="noopener">Instagram</a> · <a href="https://2gis.kz/astana/firm/70000001110276546" target="_blank" rel="noopener">2ГИС</a> · <a href="tel:+77073139319">+7 707 313-93-19</a></span>
+ </div>
+</footer>
+
+<div class="bar">
+ <a class="btn" href="https://wa.me/77005014142?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%82%D0%B8%D0%BC%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%81%D1%8A%D1%91%D0%BC%D0%BA%D1%83." target="_blank" rel="noopener">Записаться</a>
+ <a class="btn ghost" href="tel:+77073139319">Позвонить</a>
+</div>
+
+<script>
+(function(){
+  var WA='https://wa.me/77005014142?text=';
+  var META=[['Съёмка','новогодняя, семейная, парная'],['В съёмке','4 образа, 50–70 кадров'],['Запись','в WhatsApp, цену назовут']];
+  function H(sub){return {title:'Записаться на такую съёмку', href:WA+encodeURIComponent('Здравствуйте! Хочу съёмку как на фото «'+sub+'». Какие есть окна?'), meta:META};}
+  var S=[
+   ['Красный шар и бордовые шторы','красный шар и бордовые шторы'],
+   ['Клетчатая пижама и огни гирлянды','клетчатая пижама и огни гирлянды'],
+   ['Красный бант крупным планом','красный бант'],
+   ['Пара на тёмном диване у ёлки','пара у ёлки'],
+   ['Красный свитер и подарки','красный свитер и подарки'],
+   ['Фонарики и подарки у ёлки','фонарики и подарки'],
+   ['Розовые шары на бордовом бархате','розовые шары на бархате'],
+   ['Белый фон, белый наряд','белый фон']
+  ];
+  var ALT=['Девушка с красным ёлочным шаром на фоне бордовых штор','Девушка в клетчатой пижаме среди гирлянд','Красный бархатный бант крупным планом','Пара на тёмном диване у ёлки','Девушка в красном свитере опирается на подарок у ёлки','Девушка в пижаме среди подарков и фонариков','Девушка с розовыми шарами на бордовом бархате','Девушка в белом на белом фоне'];
+  var SLIDES=S.map(function(s,i){return {src:'img/cf/'+(i+1)+'.webp',alt:ALT[i],sub:s[0],h:H(s[1])};});
+  var ROTATE=44, DEPTH=0.6, PERSPECTIVE=3, FALLOFF=0.56, FADE=0.1, GAP=0.05, LOOP=true;
+
+  var count = SLIDES.length;
+  var root = document.querySelector('.cf'), frame = root.querySelector('.cf-frame'), track = root.querySelector('.cf-track');
+  var cap = document.querySelector('.cf-cap'), sub = cap.querySelector('.sub'), ttl = cap.querySelector('h3 a'), dl = cap.querySelector('dl');
+  var dotsBox = document.querySelector('.cf-dots');
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cards = [], dots = [];
+  SLIDES.forEach(function(s, i){
+    var c = document.createElement('div');
+    c.className = 'cf-card'; c.setAttribute('role','group'); c.setAttribute('aria-roledescription','слайд'); c.setAttribute('aria-label', (i+1)+' из '+count);
+    var img = new Image(); img.src = s.src; img.alt = s.alt; img.draggable = false; img.width = 560; img.height = 560;
+    if (i > 2 && i < count-2) img.loading = 'lazy';
+    c.appendChild(img); track.appendChild(c); cards.push(c);
+    var d = document.createElement('button'); d.type = 'button'; d.setAttribute('aria-label','Фото '+(i+1));
+    d.addEventListener('click', function(){ goTo(i); }); dotsBox.appendChild(d); dots.push(d);
+  });
+  var pos = 0, target = 0, width = 0, raf = null, drag = null, selected = -1;
+  function indexAt(p){ return ((Math.round(p) % count) + count) % count; }
+  function paint(){
+    if (!width) return;
+    var pitch = width * (1 + GAP);
+    cards.forEach(function(card, index){
+      var offset = index - pos;
+      if (LOOP){ offset = ((offset % count) + count) % count; if (offset > count/2) offset -= count; }
+      var dist = Math.abs(offset), ramp = Math.pow(dist, FALLOFF);
+      var tilt = Math.min(ROTATE * ramp, 82) * Math.sign(offset);
+      card.style.transform = 'translateX(calc(-50% + ' + (offset*pitch) + 'px)) translateZ(' + (-DEPTH*width*ramp) + 'px) rotateY(' + (-tilt) + 'deg)';
+      var edge = LOOP ? Math.min(1, Math.max(0, count/2 - dist)) : 1;
+      card.style.opacity = String(Math.max(0, 1 - FADE*dist) * edge);
+      card.style.zIndex = String(100 - Math.round(dist));
+    });
+  }
+  function select(i){
+    if (i === selected) return;
+    selected = i; var s = SLIDES[i];
+    sub.textContent = s.sub; ttl.textContent = s.h.title; ttl.href = s.h.href;
+    dl.innerHTML = s.h.meta.map(function(r){ return '<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>'; }).join('');
+    cap.classList.remove('swap'); void cap.offsetWidth; cap.classList.add('swap');
+    dots.forEach(function(d, k){ d.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+  }
+  function settle(t){
+    if (raf !== null) cancelAnimationFrame(raf);
+    target = t; select(indexAt(t));
+    if (reduce){ pos = t; paint(); raf = null; return; }
+    var step = function(){
+      var rem = target - pos;
+      if (Math.abs(rem) < 0.0004){ pos = target; paint(); raf = null; return; }
+      pos += rem * 0.16; paint(); raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+  }
+  function clamp(p){ return LOOP ? p : Math.max(0, Math.min(count-1, p)); }
+  function goTo(i){ settle(clamp(LOOP ? i + Math.round((target - i)/count)*count : i)); }
+  function nudge(by){ settle(clamp(Math.round(target) + by)); }
+  frame.addEventListener('pointerdown', function(e){
+    if (raf !== null){ cancelAnimationFrame(raf); raf = null; }
+    frame.setPointerCapture(e.pointerId); target = pos;
+    drag = {id:e.pointerId, x:e.clientX, pos:pos, v:0, t:performance.now()};
+  });
+  frame.addEventListener('pointermove', function(e){
+    if (!drag || drag.id !== e.pointerId) return;
+    var pitch = width * (1 + GAP); if (!pitch) return;
+    var now = performance.now(), prev = pos;
+    pos = clamp(drag.pos - (e.clientX - drag.x)/pitch);
+    drag.v = ((pos - prev) / Math.max(now - drag.t, 1)) * 1000; drag.t = now;
+    select(indexAt(pos)); paint();
+  });
+  function endDrag(e){
+    if (!drag || drag.id !== e.pointerId) return;
+    var v = drag.v; drag = null;
+    settle(clamp(Math.round(pos + Math.max(-2, Math.min(2, v * 0.18)))));
+  }
+  frame.addEventListener('pointerup', endDrag);
+  frame.addEventListener('pointercancel', endDrag);
+  frame.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowLeft'){ e.preventDefault(); nudge(-1); }
+    else if (e.key === 'ArrowRight'){ e.preventDefault(); nudge(1); }
+  });
+  root.querySelector('.cf-prev').addEventListener('click', function(){ nudge(-1); });
+  root.querySelector('.cf-next').addEventListener('click', function(){ nudge(1); });
+  function measure(){ width = cards[0].offsetWidth; frame.style.perspective = (width * PERSPECTIVE) + 'px'; paint(); }
+  new ResizeObserver(measure).observe(frame);
+  measure(); select(0);
+})();
+
+(function(){
+  var f=document.getElementById('f');
+  function v(n){return f.elements[n].value;}
+  function upd(){
+    var who=v('who'), loc=v('loc'), ex=v('extra');
+    document.getElementById('r-who').textContent=who.charAt(0).toUpperCase()+who.slice(1);
+    document.getElementById('r-loc').textContent='«'+loc+'»';
+    document.getElementById('r-ex').textContent=ex?ex.charAt(0).toUpperCase()+ex.slice(1):'нет';
+    var t='Здравствуйте! Хотим новогоднюю съёмку: '+who+', локация «'+loc+'»'+(ex?', '+ex:'')+'. Какие есть окна?';
+    document.getElementById('send').href='https://wa.me/77005014142?text='+encodeURIComponent(t);
+  }
+  f.addEventListener('change',upd); upd();
+})();
+</script>
+</body>
+</html>
